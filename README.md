@@ -1,3 +1,3 @@
 # excelrdemo
 this is my first repository 
-author - jaya varshini
+Author - jaya varshini
